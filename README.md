@@ -11,19 +11,7 @@
 
 </div>
 
-## 🛠️ Tech Stack
-
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=php,laravel,js,python,mysql,html,css,bootstrap,git,github,linux,docker&perline=6" alt="Tech Stack"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 Code. Build. Automate. Repeat.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7B2FF7&height=100&section=footer" width="100%" alt="Footer animation"/>
 
